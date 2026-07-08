@@ -1,9 +1,207 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
 :root {
   --orange-color: #da722c;
   --dark-blue-color: #023047;
   --dark-color: #070917;
   --light-color: #e8f7fb;
   --light-blue-color: #6f7dfb;
+  --white-color: #fff;
+
+  /* * Fonts */
+
+  --Poppins-font: "Poppins";
+  --Raleway-font: "Raleway";
 }
 
-@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--Poppins-font), sans-serif;
+}
+
+.wrapper {
+  max-width: 1134px;
+  margin: 0 auto;
+}
+
+/* Buttons */
+
+.btn {
+  padding: 16px 32px;
+  border-radius: 24px;
+  color: var(--white-color);
+  display: inline-block;
+  font-weight: bold;
+  font-size: 16px;
+  text-decoration: none;
+  position: relative;
+}
+
+.btn.dark {
+  background: var(--dark-blue-color);
+}
+
+.btn.light {
+  background: var(--orange-color);
+}
+
+.btn.enrol-icon::before {
+  content: url("images/enrol-icon.svg");
+  position: absolute;
+  top: 50%;
+  left: 32px;
+  transform: translateY(-50%);
+}
+
+.btn.enrol-icon {
+  padding-left: 60px;
+}
+
+/* Header */
+
+header {
+  background: linear-gradient(180deg, #6f7dfb 0%, #26308c 100%);
+  height: 100vh;
+  width: 100%;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  width: 1134px;
+  top: 36px;
+  z-index: 100;
+}
+
+nav .logo {
+  font-family: var(--Raleway-font), sans-serif;
+  font-weight: 900;
+  font-size: 40px;
+  color: var(--white-color);
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  list-style: none;
+  margin: 0;
+}
+
+nav ul li a {
+  font-family: var(--Poppins-font), sans-serif;
+  font-weight: bold;
+  font-size: 16px;
+  color: var(--white-color);
+  text-decoration: none;
+}
+
+/* Hero Section */
+
+.hero-section {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 60px;
+}
+
+.hero-section .left h1 {
+  font-family: var(--Raleway-font), sans-serif;
+  font-weight: 900;
+  font-size: 50px;
+  line-height: 125%;
+  color: var(--white-color);
+  margin-bottom: 0;
+}
+
+.hero-section .left p {
+  font-family: var(--Poppins-font), sans-serif;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 200%;
+  color: var(--white-color);
+  margin-bottom: 30px;
+  width: 457px;
+}
+
+.hero-section .left {
+  flex: 1;
+}
+
+.hero-section .right img {
+  height: 520px;
+  vertical-align: middle;
+}
+
+.hero-section .right {
+  align-self: flex-end;
+}
+
+/* Achievement Cards */
+
+.achievement-card {
+  position: absolute;
+  min-width: 200px;
+}
+
+.achievement-card .content {
+  border-radius: 24px;
+  background: var(--white-color);
+  padding: 8px 32px;
+  z-index: 10;
+  position: relative;
+}
+
+.achievement-card.students-enrolled {
+  left: 46%;
+  top: 350px;
+}
+.achievement-card.overall-rating {
+  left: 42%;
+  top: 575px;
+}
+
+.achievement-card .content div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.achievement-card h3 {
+  font-family: var(--Poppins-font), sans-serif;
+  font-weight: bold;
+  font-size: 36px;
+  color: var(--dark-blue-color);
+  margin: 0;
+  text-align: center;
+  width: 100%;
+}
+
+.achievement-card p {
+  font-family: var(--Poppins-font), sans-serif;
+  font-weight: normal;
+  font-size: 16px;
+  color: var(--dark-blue-color);
+  margin-top: -8px;
+  margin-bottom: 8px;
+}
+
+.achievement-card .bg {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  border-radius: 24px;
+  background: linear-gradient(180deg, #6f7dfb 0%, #3b448f 100%);
+  top: 8px;
+  left: 8px;
+  z-index: 1;
+}
