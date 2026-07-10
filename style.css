@@ -77,8 +77,19 @@ nav {
   align-items: center;
   position: fixed;
   width: 1134px;
-  top: 36px;
+  top: 0;
+  padding: 36px 0;
   z-index: 100;
+  transition: all 0.5s ease;
+}
+
+nav.scrolled {
+  background: var(--black-color);
+  box-shadow: 0 16px 14px -8px rgba(0, 0, 0, 0.3);
+  border-radius: 0 0 8px 8px;
+  top: 0;
+  padding: 12px;
+  opacity: 0.9;
 }
 
 nav .logo {
@@ -373,7 +384,7 @@ section p {
 .courses-section .course-card h3 {
   font-family: var(--Raleway-font), sans-serif;
   font-weight: 900;
-  font-size: 24px;
+  font-size: 25px;
   line-height: 150%;
   color: var(--dark-blue-color);
 }
@@ -520,4 +531,75 @@ footer form .submit-btn {
 
 footer .copyright {
   margin-top: 36px;
+}
+
+@media (max-width: 1100px) {
+  .btn {
+    padding: 12px 32px;
+  }
+  .wrapper {
+    padding: 0 100px;
+  }
+
+  nav {
+    width: 100%;
+    left: 0;
+    right: 0;
+    padding: 36px 100px;
+  }
+
+  nav.scrolled {
+    padding: 16px 100px;
+  }
+
+  header,
+  .hero-section,
+  header .wrapper {
+    max-height: 1100px;
+  }
+
+  .hero-section {
+    flex-direction: column;
+    position: relative;
+  }
+
+  .hero-section .left {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .hero-section .left .btn {
+    align-self: flex-start;
+  }
+
+  .hero-section .right {
+    position: absolute;
+    bottom: 0;
+  }
+
+  .hero-section .right img {
+    height: 580px;
+  }
+
+  .hero-section .left h1 {
+    font-size: 50px;
+    line-height: 125%;
+  }
+
+  .hero-section .achievement-card {
+    position: relative;
+    margin-bottom: 80px;
+  }
+  .achievement-card.students-enrolled,
+  .achievement-card.overall-rating {
+    left: unset;
+    top: unset;
+  }
+
+  .hero-section .achievement-cards {
+    align-self: flex-start;
+    margin: 40px;
+  }
 }
