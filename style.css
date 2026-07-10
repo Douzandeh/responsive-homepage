@@ -602,4 +602,98 @@ footer .copyright {
     align-self: flex-start;
     margin: 40px;
   }
+
+  h2 {
+    font-family: var(--Raleway-font), sans-serif;
+    font-weight: 900;
+    font-size: 40px;
+  }
+
+  .testimonials-section {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 50px;
+  }
+
+  .testimonials-section .testimonials-card {
+    width: 100%;
+    margin-bottom: 40px;
+  }
+
+  .testimonials-section .testimonials-card:last-child::before {
+    top: -40px;
+    left: 60px;
+    height: calc(100% + 80px);
+  }
+  .testimonials-section .testimonials-card:last-child {
+    transform: translateX(0px);
+    margin-bottom: 0;
+  }
+
+  .testimonials-section .desktop-btn {
+    display: none;
+  }
+
+  .testimonials-section .mobile-btn {
+    display: block;
+    align-self: flex-end;
+    order: 3;
+  }
+
+  .testimonials-section .right {
+    order: 1;
+  }
+
+  .testimonials-section .left {
+    order: 2;
+  }
+
+  .testimonials-section .right p {
+    display: inline;
+  }
+
+  .testimonials-section h2 {
+    margin-bottom: 20px;
+  }
+
+  .courses-section .course-cards {
+    flex-direction: column;
+    gap: 80px;
+  }
+
+  .courses-section .course-card {
+    margin: 0;
+  }
+
+  .courses-section h2 {
+    margin-bottom: 40px;
+  }
+
+  .courses-section .course-card img {
+    height: 260px;
+    object-fit: cover;
+  }
+
+  .courses-section .course-card h3 {
+    font-size: 34px;
+  }
+
+  .courses-section .wrapper .btn {
+    right: 100px;
+  }
+
+  .courses-section .course-card:last-child {
+    margin-bottom: 50px;
+  }
+
+  footer .links-container {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  footer .links-container .links:last-child {
+    grid-column: 1/3;
+  }
+  form {
+    margin-right: 185px;
+  }
 }
