@@ -534,7 +534,7 @@ footer .copyright {
 }
 
 nav.mobile-nav,
-.moblie-menu-container {
+.mobile-menu-container {
   display: none;
 }
 
@@ -717,9 +717,9 @@ nav.mobile-nav,
     box-shadow: 0 9px 21px -5px rgba(0, 0, 0, 0.3);
   }
 
-  .moblie-menu-container {
+  .mobile-menu-container {
     position: fixed;
-    height: 100%;
+    height: 100vh;
     width: 100%;
     top: 0;
     left: 100%;
@@ -731,11 +731,11 @@ nav.mobile-nav,
     transition: all 0.4s ease;
   }
 
-  .moblie-menu-container.active {
+  .mobile-menu-container.active {
     left: 0;
   }
 
-  .moblie-menu-container .close-icon {
+  .mobile-menu-container .close-icon {
     position: fixed;
     top: 32px;
     right: 100px;
@@ -744,24 +744,132 @@ nav.mobile-nav,
     transition: all 0.4s ease;
   }
 
-  .moblie-menu-container.active .close-icon {
+  .mobile-menu-container.active .close-icon {
     opacity: 1;
     pointer-events: auto;
   }
 
-  .moblie-menu-container ul {
+  .mobile-menu-container ul {
     list-style: none;
     padding: 0;
   }
 
-  .moblie-menu-container ul li {
+  .mobile-menu-container ul li {
     margin: 30px 0;
     text-align: center;
   }
 
-  .moblie-menu-container ul li a {
+  .mobile-menu-container ul li a {
     color: var(--white-color);
     text-decoration: none;
     font-size: 18px;
+  }
+}
+
+@media (max-width: 700px) {
+  .wrapper {
+    padding: 0 32px;
+  }
+
+  .hero-section .left p {
+    width: 100%;
+  }
+
+  .app-section .app-buttons {
+    flex-direction: column;
+  }
+  nav.mobile-nav {
+    padding: 32px;
+  }
+
+  nav.mobile-nav.scrolled {
+    padding: 8px 32px;
+  }
+
+  .mobile-menu-container .close-icon {
+    right: 32px;
+  }
+
+  .hero-section .left h1 {
+    font-size: 36px;
+  }
+
+  .hero-section .right img {
+    height: 400px;
+  }
+
+  .hero-section .right {
+    overflow: hidden;
+  }
+
+  .achievement-card h3 {
+    font-size: 30px;
+  }
+
+  .hero-section .achievement-card {
+    margin-bottom: 48px;
+  }
+
+  .hero-section .achievement-cards {
+    margin: 0;
+  }
+
+  h2 {
+    font-size: 30px;
+  }
+
+  .testimonials-section .testimonials-card .info h4 {
+    font-size: 18px;
+  }
+
+  .testimonials-section .testimonials-card .info p.company {
+    font-size: 14px;
+  }
+
+  .testimonials-section .testimonials-card img {
+    height: 100px;
+    width: 100px;
+  }
+
+  .courses-section .wrapper {
+    padding: 0;
+  }
+
+  .courses-section .course-card img {
+    height: 240px;
+  }
+
+  .courses-section .wrapper .btn {
+    right: 32px;
+  }
+
+  footer .links-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 40px;
+  }
+
+  footer .links-container .links:last-child {
+    grid-column: 1 / 2;
+  }
+
+  footer ul {
+    padding: 0;
+  }
+
+  form {
+    margin-right: 5px;
+  }
+
+  footer form .submit-btn {
+    position: static;
+    transform: none;
+    margin-top: 12px;
+    width: 100%;
+  }
+
+  footer .copyright {
+    margin-top: 80px;
+    text-align: center;
   }
 }
